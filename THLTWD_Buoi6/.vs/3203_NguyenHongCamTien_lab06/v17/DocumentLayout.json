@@ -1,0 +1,446 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\frmtruyvet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\frmtruyvet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\frmtruyvet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\frmtruyvet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\frmtruyvet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\frmtruyvet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:17:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:17:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:18:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:18:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06.csproj|D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:16:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:16:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:15:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:15:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:14:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:14:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:13:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:13:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:12:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:12:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:11:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:11:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:10:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:10:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:9:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:9:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:8:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:8:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:7:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:7:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCC0EFEA-26A0-4DDD-83D8-008D2D2B0C60}|lab06_DAL\\lab06_DAL.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06_dal\\qlcv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCC0EFEA-26A0-4DDD-83D8-008D2D2B0C60}|lab06_DAL\\lab06_DAL.csproj|solutionrelative:lab06_dal\\qlcv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCC0EFEA-26A0-4DDD-83D8-008D2D2B0C60}|lab06_DAL\\lab06_DAL.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06_dal\\tinhtrang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCC0EFEA-26A0-4DDD-83D8-008D2D2B0C60}|lab06_DAL\\lab06_DAL.csproj|solutionrelative:lab06_dal\\tinhtrang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B628DED4-E9BC-443C-B843-1FE48F0C8773}|lab06_BUS\\lab06_BUS.csproj|D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_bus\\tinhtrangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B628DED4-E9BC-443C-B843-1FE48F0C8773}|lab06_BUS\\lab06_BUS.csproj|solutionrelative:lab06_bus\\tinhtrangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:6:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:6:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B628DED4-E9BC-443C-B843-1FE48F0C8773}|lab06_BUS\\lab06_BUS.csproj|D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_bus\\benhnhanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B628DED4-E9BC-443C-B843-1FE48F0C8773}|lab06_BUS\\lab06_BUS.csproj|solutionrelative:lab06_bus\\benhnhanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B628DED4-E9BC-443C-B843-1FE48F0C8773}|lab06_BUS\\lab06_BUS.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06_dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B628DED4-E9BC-443C-B843-1FE48F0C8773}|lab06_BUS\\lab06_BUS.csproj|solutionrelative:lab06_dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:3:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:3:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|d:\\source\\winform-tqq\\3203_nguyenhongcamtien_lab06\\lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:2:0:{FAEE3CF5-1780-44B1-8613-B7A76B619A4D}|lab06\\lab06_GUI.csproj|solutionrelative:lab06\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeToolTip": "lab06\\Form1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwHgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T10:01:23.776Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\LTTMTWindows\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]*",
+              "RelativeToolTip": "..\\..\\..\\LTTMTWindows\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T09:14:43.767Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:42:39.239Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:39:11.859Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmTruyVet.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\frmTruyVet.cs",
+              "RelativeDocumentMoniker": "lab06\\frmTruyVet.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\frmTruyVet.cs",
+              "RelativeToolTip": "lab06\\frmTruyVet.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:34:47.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmTruyVet.Designer.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\frmTruyVet.Designer.cs",
+              "RelativeDocumentMoniker": "lab06\\frmTruyVet.Designer.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\frmTruyVet.Designer.cs",
+              "RelativeToolTip": "lab06\\frmTruyVet.Designer.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:31:44.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmTruyVet.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\frmTruyVet.cs",
+              "RelativeDocumentMoniker": "lab06\\frmTruyVet.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\frmTruyVet.cs [Design]",
+              "RelativeToolTip": "lab06\\frmTruyVet.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:30:58.798Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:30:22.275Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:27:57.478Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:20:49.692Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:18:07.029Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:15:39.21Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.Designer.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.Designer.cs",
+              "RelativeToolTip": "lab06\\Form1.Designer.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAEwPYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T11:50:05.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:25:31.303Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:12:58.113Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:12:54.515Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:11:03.649Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:10:49.267Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:06:35.418Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TinhTrang.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_DAL\\TinhTrang.cs",
+              "RelativeDocumentMoniker": "lab06_DAL\\TinhTrang.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_DAL\\TinhTrang.cs",
+              "RelativeToolTip": "lab06_DAL\\TinhTrang.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:05:21.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QLCV.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_DAL\\QLCV.cs",
+              "RelativeDocumentMoniker": "lab06_DAL\\QLCV.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_DAL\\QLCV.cs",
+              "RelativeToolTip": "lab06_DAL\\QLCV.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:02:56.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_DAL\\App.config",
+              "RelativeDocumentMoniker": "lab06_DAL\\App.config",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_DAL\\App.config",
+              "RelativeToolTip": "lab06_DAL\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-09T18:03:51.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T17:56:11.133Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TinhtrangService.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_BUS\\TinhtrangService.cs",
+              "RelativeDocumentMoniker": "lab06_BUS\\TinhtrangService.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_BUS\\TinhtrangService.cs",
+              "RelativeToolTip": "lab06_BUS\\TinhtrangService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T01:12:45.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs",
+              "RelativeDocumentMoniker": "lab06\\Form1.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06\\Form1.cs [Design]",
+              "RelativeToolTip": "lab06\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T00:31:28.018Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BenhnhanService.cs",
+              "DocumentMoniker": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_BUS\\BenhnhanService.cs",
+              "RelativeDocumentMoniker": "lab06_BUS\\BenhnhanService.cs",
+              "ToolTip": "D:\\source\\Winform-TQQ\\3203_NguyenHongCamTien_lab06\\lab06_BUS\\BenhnhanService.cs",
+              "RelativeToolTip": "lab06_BUS\\BenhnhanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T01:12:24.128Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

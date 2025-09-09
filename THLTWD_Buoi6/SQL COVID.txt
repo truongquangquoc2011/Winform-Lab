@@ -1,0 +1,97 @@
+USE [master]
+GO
+IF EXISTS (SELECT name FROM sys.databases WHERE name = 'Covid19')
+    DROP DATABASE Covid19;
+GO
+CREATE DATABASE [Covid19]
+GO
+USE [Covid19]
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[BenhNhan](
+[MaBN] [nvarchar](6) NOT NULL,
+[TenBN] [nvarchar](150) NOT NULL,
+[MaTT] [int] NOT NULL,
+[GhiChu] [nvarchar](max) NULL,
+[BNTXG] [nvarchar](6) NULL,
+CONSTRAINT [PK_BenhNhan] PRIMARY KEY CLUSTERED
+(
+[MaBN] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF,
+ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON
+[PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[TinhTrang](
+[MaTT] [int] NOT NULL,
+[TenTT] [nvarchar](150) NOT NULL,
+CONSTRAINT [PK_TrangThai] PRIMARY KEY CLUSTERED
+(
+[MaTT] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF,
+ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON
+[PRIMARY]
+) ON [PRIMARY]
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES (N'BN1342',
+N'Nguyễn Văn A', 2, N'Sau khi trở về từ khu cách ly tập trung để cách ly tại nhà, bệnh
+nhân 1342 - nam tiếp viên Vietnam Airlines đã không tuân thủ quy định, dẫn đến việc lây
+nhiễm cho người khác và khiến cho nhiều người phải cách ly, nhiều cơ sở kinh doanh và
+trường học phải tạm đóng cửa.', NULL)
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES (N'BN1347',
+N'Nguyễn Văn B', 2, N'-Nhập cảnh trên chuyến bay VN5301 từ Nhật – Cần Thơ – Sài Gòn
+-Cách ly tại khu cách ly của hãng hàng không Vietnam Airlines. Thành viên tổ bay được
+lấy mẫu xét nghiệm SARS-COV-2 lần 1 ngày 15/11/2020, lần 2 ngày 18/11/2020 và có kết
+quả xét nghiệm âm tính.', N'BN1342')
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES (N'BN1515',
+N'Nguyễn Văn C', 2, N'-Từ Qatar nhập cảnh Sân bay Tân Sơn Nhất trên chuyến bay QR970
+ngày 9/1/2021 - Cách ly ngay sau khi nhập cảnh tại TP. Hồ Chí Minh', NULL)
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES (N'BN2222',
+N'Nguyễn Văn D', 3, N'- Tiếp xúc gần với bệnh nhân 1347', N'BN1347')
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES (N'BN3132',
+N'Nguyễn Văn E', 3, N'- Tiếp xúc gần với bệnh nhân 2222', N'BN2222')
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES 
+(N'BN4567', N'Nguyễn Văn H', 1, N'Trở về từ khu cách ly tập trung sau khi xét nghiệm âm tính.', NULL)
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES 
+(N'BN4568', N'Lê Thị M', 3, N'Tái nhiễm COVID-19 sau 2 tháng bình phục.', N'BN1234')
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES 
+(N'BN4569', N'Phạm Quốc T', 5, N'Tử vong sau khi điều trị 2 tuần tại bệnh viện dã chiến.', NULL)
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES 
+(N'BN4570', N'Trần Minh Q', 2, N'Dương tính sau khi tiếp xúc gần với bệnh nhân đã xác định.', N'BN4567')
+GO
+INSERT [dbo].[BenhNhan] ([MaBN], [TenBN], [MaTT], [GhiChu], [BNTXG]) VALUES 
+(N'BN4571', N'Ngô Thị P', 6, N'Tái nhiễm lần 2, đang được cách ly và điều trị tại bệnh viện.', NULL)
+GO
+INSERT [dbo].[TinhTrang] ([MaTT], [TenTT]) VALUES (1, N'Âm Tính')
+GO
+INSERT [dbo].[TinhTrang] ([MaTT], [TenTT]) VALUES (2, N'Dương Tính')
+GO
+INSERT [dbo].[TinhTrang] ([MaTT], [TenTT]) VALUES (3, N'Tái Nhiễm')
+GO
+INSERT [dbo].[TinhTrang] ([MaTT], [TenTT]) VALUES (4, N'Bình phục')
+GO
+INSERT [dbo].[TinhTrang] ([MaTT], [TenTT]) VALUES (5, N'Tử vong')
+GO
+INSERT [dbo].[TinhTrang] ([MaTT], [TenTT]) VALUES (6, N'Tái nhiễm lần 2')
+GO
+ALTER TABLE [dbo].[BenhNhan] WITH CHECK ADD CONSTRAINT [FK_BenhNhan_TinhTrang]
+FOREIGN KEY([MaTT])
+REFERENCES [dbo].[TinhTrang] ([MaTT])
+GO
+ALTER TABLE [dbo].[BenhNhan] CHECK CONSTRAINT [FK_BenhNhan_TinhTrang]
+GO

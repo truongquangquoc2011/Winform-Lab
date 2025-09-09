@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B77BFB8D-1FB1-4EFC-A9E3-09CA584DEC54}|Lab02\\Lab02.csproj|d:\\source\\3203_nguyenhongcamtien\\thltwd_buoi2\\lab02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B77BFB8D-1FB1-4EFC-A9E3-09CA584DEC54}|Lab02\\Lab02.csproj|solutionrelative:lab02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B77BFB8D-1FB1-4EFC-A9E3-09CA584DEC54}|Lab02\\Lab02.csproj|D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\lab02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B77BFB8D-1FB1-4EFC-A9E3-09CA584DEC54}|Lab02\\Lab02.csproj|solutionrelative:lab02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\lab01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|solutionrelative:lab01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\lab01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|solutionrelative:lab01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\lab01\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|solutionrelative:lab01\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\lab01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EF578C1-A56E-4659-BEB2-75D2C37A2C1D}|Lab01\\Lab01.csproj|solutionrelative:lab01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab02\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab02\\Form1.cs",
+              "ToolTip": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab02\\Form1.cs",
+              "RelativeToolTip": "Lab02\\Form1.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAgwKYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:46:42.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab02\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab02\\Form1.cs",
+              "ToolTip": "D:\\source\\3203_NguyenHongCamTien\\3203_NguyenHongCamTien\\Lab02\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\3203_NguyenHongCamTien\\Lab02\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:47:40.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab01\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab01\\Form1.cs",
+              "ToolTip": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab01\\Form1.cs",
+              "RelativeToolTip": "Lab01\\Form1.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAADwv6gAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:43:18.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab01\\Form1.resx",
+              "RelativeDocumentMoniker": "Lab01\\Form1.resx",
+              "ToolTip": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab01\\Form1.resx",
+              "RelativeToolTip": "Lab01\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-08T15:43:06.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab01\\Program.cs",
+              "RelativeDocumentMoniker": "Lab01\\Program.cs",
+              "ToolTip": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab01\\Program.cs",
+              "RelativeToolTip": "Lab01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:43:03.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\source\\3203_NguyenHongCamTien\\THLTWD_Buoi2\\Lab01\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab01\\Form1.cs",
+              "ToolTip": "D:\\source\\3203_NguyenHongCamTien\\3203_NguyenHongCamTien\\Lab01\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\3203_NguyenHongCamTien\\Lab01\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:43:00.164Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

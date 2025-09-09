@@ -1,0 +1,15 @@
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\obj\Debug\lab06_BUS.csproj.AssemblyReference.cache
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\obj\Debug\lab06_BUS.csproj.CoreCompileInputs.cache
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\lab06_BUS.dll.config
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\lab06_BUS.dll
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\lab06_BUS.pdb
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\EntityFramework.dll
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\EntityFramework.SqlServer.dll
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\lab06_DAL.dll
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\lab06_DAL.pdb
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\lab06_DAL.dll.config
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\EntityFramework.xml
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\bin\Debug\EntityFramework.SqlServer.xml
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\obj\Debug\lab06_BUS.csproj.Up2Date
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\obj\Debug\lab06_BUS.dll
+D:\source\Winform-TQQ\3203_NguyenHongCamTien_lab06\lab06_BUS\obj\Debug\lab06_BUS.pdb

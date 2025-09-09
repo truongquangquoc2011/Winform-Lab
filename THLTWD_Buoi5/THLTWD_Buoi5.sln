@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35506.116 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab05_GUI", "lab05_GUI\lab05_GUI.csproj", "{7D476D90-E951-4BE7-AFB5-4D6253272089}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab05_DAL", "lab05_DAL\lab05_DAL.csproj", "{5F451B74-09BD-41C1-8C50-0C8502C6A892}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab05_BUS", "lab05_BUS\lab05_BUS.csproj", "{F1ABAE35-B9F2-449D-8DE1-D6DABFDE6D06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D476D90-E951-4BE7-AFB5-4D6253272089}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D476D90-E951-4BE7-AFB5-4D6253272089}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D476D90-E951-4BE7-AFB5-4D6253272089}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D476D90-E951-4BE7-AFB5-4D6253272089}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F451B74-09BD-41C1-8C50-0C8502C6A892}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F451B74-09BD-41C1-8C50-0C8502C6A892}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F451B74-09BD-41C1-8C50-0C8502C6A892}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F451B74-09BD-41C1-8C50-0C8502C6A892}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1ABAE35-B9F2-449D-8DE1-D6DABFDE6D06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1ABAE35-B9F2-449D-8DE1-D6DABFDE6D06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1ABAE35-B9F2-449D-8DE1-D6DABFDE6D06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1ABAE35-B9F2-449D-8DE1-D6DABFDE6D06}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

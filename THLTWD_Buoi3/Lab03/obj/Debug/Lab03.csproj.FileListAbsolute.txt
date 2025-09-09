@@ -1,0 +1,15 @@
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\bin\Debug\Lab03.exe.config
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\bin\Debug\Lab03.exe
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\bin\Debug\Lab03.pdb
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\bin\Debug\Interop.WMPLib.dll
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\bin\Debug\AxInterop.WMPLib.dll
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.csproj.AssemblyReference.cache
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Interop.WMPLib.dll
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\AxInterop.WMPLib.dll
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.csproj.ResolveComReference.cache
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.Form1.resources
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.Properties.Resources.resources
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.csproj.GenerateResource.cache
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.csproj.CoreCompileInputs.cache
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.exe
+D:\LTTMTWindows\3203_NguyenHongCamTien_B3\Lab03\obj\Debug\Lab03.pdb

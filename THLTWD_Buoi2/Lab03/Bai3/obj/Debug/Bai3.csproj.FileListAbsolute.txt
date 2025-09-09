@@ -1,0 +1,21 @@
+F:\LT Windows\Bai3\Bai3\bin\Debug\Bai3.exe.config
+F:\LT Windows\Bai3\Bai3\bin\Debug\Bai3.exe
+F:\LT Windows\Bai3\Bai3\bin\Debug\Bai3.pdb
+F:\LT Windows\Bai3\Bai3\obj\Debug\Bai3.csproj.AssemblyReference.cache
+F:\LT Windows\Bai3\Bai3\obj\Debug\Bai3.Form1.resources
+F:\LT Windows\Bai3\Bai3\obj\Debug\Bai3.Properties.Resources.resources
+F:\LT Windows\Bai3\Bai3\obj\Debug\Bai3.csproj.GenerateResource.cache
+F:\LT Windows\Bai3\Bai3\obj\Debug\Bai3.csproj.CoreCompileInputs.cache
+F:\LT Windows\Bai3\Bai3\obj\Debug\Bai3.exe
+F:\LT Windows\Bai3\Bai3\obj\Debug\Bai3.pdb
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\bin\Debug\Bai3.exe.config
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\bin\Debug\Bai3.exe
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\bin\Debug\Bai3.pdb
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.csproj.AssemblyReference.cache
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.exe.config
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.Form1.resources
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.Properties.Resources.resources
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.csproj.GenerateResource.cache
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.csproj.CoreCompileInputs.cache
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.exe
+D:\source\3203_NguyenHongCamTien\3203_NguyenHongCamTien\Lab03\Bai3\obj\Debug\Bai3.pdb
